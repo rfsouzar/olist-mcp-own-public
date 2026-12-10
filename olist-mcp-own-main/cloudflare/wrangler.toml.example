@@ -1,0 +1,17 @@
+# Copie para wrangler.toml e preencha. O wrangler.toml está no .gitignore:
+# não faça commit dos seus IDs.
+
+name = "olist-mcp-own"
+main = "src/worker-minimal.js"
+compatibility_date = "2025-07-01"
+
+[[kv_namespaces]]
+binding = "TOKENS"
+id = "COLE_AQUI_O_ID_DO_KV_NAMESPACE"
+
+[vars]
+CLIENT_ID = "COLE_AQUI_O_CLIENT_ID_DO_APLICATIVO_TINY"
+
+# Secrets: NÃO coloque aqui. Configure com:
+#   npx wrangler secret put CLIENT_SECRET
+#   npx wrangler secret put MCP_ACCESS_KEY

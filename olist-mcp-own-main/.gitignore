@@ -1,0 +1,11 @@
+node_modules/
+*.log
+
+# configuração local com IDs/segredos reais
+cloudflare/wrangler.toml
+.dev.vars
+.wrangler/
+
+# legado (versão local antiga)
+config.json
+tokens.json
